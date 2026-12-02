@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+# 학습 모델 파일
+models/*.joblib
+
+# 개인 환경 파일
+.DS_Store
